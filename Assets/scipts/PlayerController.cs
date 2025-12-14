@@ -4,6 +4,8 @@ using UnityEngine;
 
 public class PlayerController : MonoBehaviour
 {
+
+    public float speed = 11.0f;
     // Start is called once before the first execution of Update after the MonoBehaviour is created
     void Start()
     {
@@ -16,6 +18,6 @@ public class PlayerController : MonoBehaviour
         // move vehicle forward
         // transform.Translate(0, 0, 1);
         // below line is same as above...
-        transform.Translate(Vector3.forward* Time.deltaTime);
+        transform.Translate(Vector3.forward* Time.deltaTime* speed);
     }
 }
